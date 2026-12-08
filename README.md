@@ -4,6 +4,9 @@ Viste is an AI-first skill for building information-dense websites for open-sour
 
 ## Install and use
 
+> [!TIP]
+> This project is designed exclusively for AI agents, not humans!
+
 Install the skill for use across projects.
 
 ```sh
