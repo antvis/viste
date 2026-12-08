@@ -1,0 +1,115 @@
+README.md
+  s_16c68352f0f11f::t_5faca6577b155b 1-30
+SKILL.md
+  s_67de29a0f0205f::t_8c49801551077c 1-10
+agents/openai.yaml
+  s_16c68352f0f11f::t_7910c2c13615ee 1-4
+references/content-and-geo.md
+  s_16c68352f0f11f::t_a870d18f945d0c 1-14
+references/layout-and-slots.md
+  s_16c68352f0f11f::t_b3ae5a19d6e728 1-40
+references/publish.md
+  s_16c68352f0f11f::t_7cfb45673d12dd 1-23
+template/.gitignore
+  s_16c68352f0f11f::t_3e47c4a9804ed7 1-2
+template/LICENSE.md
+  s_16c68352f0f11f::t_f40277d3a66ed3 1-21
+template/content/api-en.md
+  s_16c68352f0f11f::t_9539b100ad763b 1-26
+template/content/api-zh.md
+  s_16c68352f0f11f::t_ad706b19da3d39 1-26
+template/content/bilingual-en.md
+  s_16c68352f0f11f::t_fadcce538799e0 1-14
+template/content/bilingual-zh.md
+  s_16c68352f0f11f::t_8c4e6f3d062b69 1-14
+template/content/changelog-en.md
+  s_16c68352f0f11f::t_ba6d9529d2d322 1-12
+template/content/changelog-zh.md
+  s_16c68352f0f11f::t_d566fe7f667ae2 1-12
+template/content/cli-en.md
+  s_16c68352f0f11f::t_d11cd7eb560fd3 1-16
+template/content/cli-zh.md
+  s_16c68352f0f11f::t_d3a9023ba8f8ef 1-16
+template/content/component-library-en.md
+  s_16c68352f0f11f::t_8a2a7ee08f2486 1-14
+template/content/component-library-zh.md
+  s_16c68352f0f11f::t_24926e7bbd38c7 1-14
+template/content/discovery-en.md
+  s_16c68352f0f11f::t_efb6aaf41b502c 1-16
+template/content/discovery-zh.md
+  s_16c68352f0f11f::t_dd636674c351a8 1-16
+template/content/index.ts
+  s_16c68352f0f11f::t_21bfb7ef777221 1-159
+template/content/overview-en.md
+  s_16c68352f0f11f::t_ce52451b2d1da1 1-10
+template/content/overview-zh.md
+  s_16c68352f0f11f::t_6886b148d541ac 1-10
+template/content/quickstart-en.md
+  s_16c68352f0f11f::t_e1eaf7f9a984b0 1-22
+template/content/quickstart-zh.md
+  s_16c68352f0f11f::t_e9333268e34cd7 1-22
+template/content/release-en.md
+  s_16c68352f0f11f::t_dfed0bdc969fbd 1-14
+template/content/release-zh.md
+  s_16c68352f0f11f::t_ad390d07215b86 1-14
+template/content/sdk-en.md
+  s_16c68352f0f11f::t_a454b52063664b 1-16
+template/content/sdk-zh.md
+  s_16c68352f0f11f::t_e6b3c26a407b7a 1-16
+template/content/showcase-en.md
+  s_16c68352f0f11f::t_085bf657aeaea1 1-15
+template/content/showcase-zh.md
+  s_16c68352f0f11f::t_8a473be384e9e7 1-15
+template/index.ts
+  s_16c68352f0f11f::t_741a6e7ad16c65 1-38
+template/package.json
+  s_16c68352f0f11f::t_c3c729ba1cd1a6 1-18
+template/public/sample/zoom.js
+  s_16c68352f0f11f::t_8c8400419a7255 1-26
+template/public/site.css
+  s_16c68352f0f11f::t_3730c886c301b9 1-317
+template/public/site.js
+  s_16c68352f0f11f::t_2182152a9bf336 1-60
+template/public/theme.css
+  s_16c68352f0f11f::t_140c8a9105b0ca 1-36
+template/tsconfig.json
+  s_16c68352f0f11f::t_b930e1a0c12f1a 1-12
+template/utils/check.ts
+  s_16c68352f0f11f::t_3593369f97b1c2 1-42
+template/utils/index.ts
+  s_16c68352f0f11f::t_4cbc32a3a40b3d 1-6
+template/utils/markdown.ts
+  s_16c68352f0f11f::t_efb07efc885b3a 1-91
+template/utils/render.ts
+  s_16c68352f0f11f::t_9e43ea80c15a10 1-182
+template/utils/routes.ts
+  s_16c68352f0f11f::t_f6691b88049342 1-66
+template/utils/seo.ts
+  s_16c68352f0f11f::t_4ccaa9256b3a22 1-65
+template/utils/types.ts
+  s_16c68352f0f11f::t_01da91ab4f5ec2 1-102
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "331bddacd3d071cfb9064026c223a654d60d6bb5",
+  "prompts": {},
+  "sessions": {
+    "s_16c68352f0f11f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a254bd-1e9f-7e52-abcf-e0591a3acff5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "hustcc <i@hust.cc>"
+    },
+    "s_67de29a0f0205f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25436-d408-7323-851e-199e017e77e8",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "hustcc <i@hust.cc>"
+    }
+  }
+}
