@@ -1,0 +1,4 @@
+interface:
+  display_name: "Viste"
+  short_description: "Build dense open-source sites for search and AI"
+  default_prompt: "使用 $viste 为当前仓库生成信息密度高的官网，提供可核实的项目事实、最小用法和适合 SEO 与 GEO 的静态文档。"
